@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: QuickRec-Setup-1.0.0.exe
+    sha512: DlX3+ofhBgpIgNMSxX8Bd+ec7WpSakl3F9IufUAQ6mJzgDuQ37rers1AWE4T9F1iFv0ErNHbS771L6WN60ovcA==
+    size: 76528213
+path: QuickRec-Setup-1.0.0.exe
+sha512: DlX3+ofhBgpIgNMSxX8Bd+ec7WpSakl3F9IufUAQ6mJzgDuQ37rers1AWE4T9F1iFv0ErNHbS771L6WN60ovcA==
+releaseDate: '2026-04-06T07:22:57.670Z'
